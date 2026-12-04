@@ -1,0 +1,80 @@
+/* Formulari */
+.login-form {
+    height: auto;
+    width: 380px;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+                rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+
+/* Icona de dalt */
+.login-icon {
+    text-align: center;
+    color: green;
+}
+
+/* Títol */
+.login-title {
+    font-weight: 700;
+}
+
+/* Botó de login */
+.login-btn {
+    font-weight: 600;
+}
+
+/* Enllaç "Create Account" */
+.login-register {
+    font-weight: 600;
+    color: navy;
+}
+
+.login-register a {
+    text-decoration: none;
+}
+
+/* Enllaç de login a la barra */
+.nav-login {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Formulari de cerca */
+.cerca-form {
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+                rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    background: #fff;
+    padding: 1rem;
+    margin-left: 0;
+    margin-right: 0;
+    border-radius: 0.5rem;
+}
+
+/* Targeta de producte */
+.producte-card {
+    border: none;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+                rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    transition: transform 0.15s ease;
+}
+
+.producte-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Zona de la "imatge" (icona mentre no hi ha fotos) */
+.producte-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 160px;
+    background: #e9f5ec;
+    color: green;
+}
+
+/* Preu */
+.producte-preu {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: navy;
+}
